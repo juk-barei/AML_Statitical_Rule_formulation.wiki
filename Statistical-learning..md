@@ -1,5 +1,16 @@
 # Upload all statistical learning files in here.
 
-Ex:
-[2104.02144v1.pdf](https://github.com/user-attachments/files/35932812/2104.02144v1.pdf)
-[ARCHITECTURE.md](https://github.com/user-attachments/files/35932791/ARCHITECTURE.md)
+## Description
+Each file should have its own reference (attachment of links to it)
+
+## Guidelines
+- filename format: 
+- each file has in-text citation and references in APA citation format.
+- 
+
+## Statistical learning with rule-based.
+- 
+## Statistical learning with ML.
+- 
+## All references (put each new reference at the bottom):
+- 
