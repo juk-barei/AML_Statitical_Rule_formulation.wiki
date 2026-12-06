@@ -1,1 +1,3 @@
-## By FINE's DPA team of Juk-Barei organization. Layhok Leng and Kimhong Keo.
+## By DPA team of FINE project in Juk-Barei organization. 
+## Layhok Leng and Kimhong Keo.
+## Phnom Penh, Cambodia
