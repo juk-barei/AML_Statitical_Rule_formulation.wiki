@@ -1,5 +1,9 @@
 ## Description 
-Besides docs that contains focused piece of information and some AI-generated text(not all of it are AI-generated), this wiki is the container of a broader overview of concepts being described from top level down, so you can understand not just details implementation,but also how the authors of this repository form their thought around the whole project in a big picture.
+All wiki files in here will also contains in `docs/dev` sub directories. Unlike other docs files that contains focused piece of information and some AI-generated text(not all of it are AI-generated), this wiki is the container of top level frameworks about different areas of the project. It is how the authors of this repository think about whole project in a big picture.
+## If `docs/dev` already has all files in wiki, what is the point of wiki then?
+- The authors want it to.
+- Newcomers who don't want to clone the repo yet and need more info, can just look at this wiki.
+- When doing report or some need some reviews, the authors can just come and use the wiki.
 
 ## What you'll learn
 ### 1. Math: basic statistics concept like:
